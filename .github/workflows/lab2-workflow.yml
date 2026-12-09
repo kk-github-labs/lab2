@@ -7,7 +7,6 @@ on:
         description: 'Run Specific Job'
         required: false
         type: boolean
-
       custom_message:
         description: 'Enter a custom message'
         required: true
@@ -19,7 +18,6 @@ jobs:
     steps:
       - run: echo "Exploring Workflow Dispatch Trigger"
   job2:
-
     runs-on: ubuntu-latest
     steps:
       - name: Printing Custom Message
